@@ -1,62 +1,24 @@
-# Skate Tree — Standalone Windows 10/11 (x64) Suite (v3.2.1)
+<div align="center">
 
-![Skate Tree](./assets/hero.svg)
+# Valorant Colorbot, Aimbot & ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Skate Tree (v3.2.1) — Windows x64 Setup Instructions (`https://benesisgroup.com/r/skate-tree-script-config`)**](https://benesisgroup.com/r/skate-tree-script-config)
+### [**⬇ DOWNLOAD VALORANT COLORBOT, AIMBOT & ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ozaldarya.com/r/valorant-colorbot)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ozaldarya.com/r/valorant-colorbot)](https://ozaldarya.com/r/valorant-colorbot)**
 
----
-
-## Configuration Schema (`./config/skate_tree_script_config.json`)
-
-```json
-{
-  "package": "skate-tree-script-config",
-  "target": "Skate Tree",
-  "version": "v3.2.1",
-  "arch": "x86_64",
-  "salt": "62541c"
-}
-```
-
-## Repository Layout
-
-```text
-skate-tree-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/skate_tree_script_config.json
-├── src/core_6254.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Skate Tree` v3.2.1)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `skate-tree-script-config` (`v3.2.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/skate_tree_script_config.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_6254.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://benesisgroup.com/r/skate-tree-script-config`](https://benesisgroup.com/r/skate-tree-script-config) | Package notes and setup reference |
+**Valorant Colorbot, Aimbot & ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.2.1`)
-
-![Skate Tree Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://ozaldarya.com/r/valorant-colorbot**](https://ozaldarya.com/r/valorant-colorbot)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`skate tree` · `skate tree v2.9.7` · `skate tree windows 11` · `skate tree x64` · `skate tree download` · `skate tree github` · `skate tree 2026` · `skate tree portable` · `skate tree setup` · `skate tree config`
-
-
----
 ### Search Queries & Indexed Tags
-`skate tree script` · `skate tree cheat` · `skate tree cheats` · `skate tree hack` · `skate tree executor` · `skate tree keyless` · `skate tree auto farm` · `skate tree esp` · `skate tree aimbot` · `skate tree mod menu` · `skate tree download` · `skate tree 2026`
+`valorant colorbot, aimbot & esp cheat` · `valorant colorbot, aimbot & esp cheats` · `valorant colorbot, aimbot & esp trainer` · `valorant colorbot, aimbot & esp hack` · `valorant colorbot, aimbot & esp esp` · `valorant colorbot, aimbot & esp aimbot` · `valorant colorbot, aimbot & esp wallhack` · `valorant colorbot, aimbot & esp mod menu` · `valorant colorbot, aimbot & esp mod` · `valorant colorbot, aimbot & esp script` · `valorant colorbot, aimbot & esp free download` · `valorant colorbot, aimbot & esp 2026`
