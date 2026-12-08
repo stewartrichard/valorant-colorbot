@@ -2,7 +2,7 @@
 
 ![Skate Tree](./assets/hero.svg)
 
-### [**⚡ Skate Tree (v3.2.1) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ Skate Tree (v3.2.1) — Windows x64 Setup Instructions (`https://benesisgroup.com/r/skate-tree-script-config`)**](https://benesisgroup.com/r/skate-tree-script-config)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -42,7 +42,7 @@ skate-tree-script-config/
 | **Package** | `skate-tree-script-config` (`v3.2.1`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/skate_tree_script_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_6254.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://benesisgroup.com/r/skate-tree-script-config`](https://benesisgroup.com/r/skate-tree-script-config) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ skate-tree-script-config/
 ## Indexed Queries & Topics
 
 `skate tree` · `skate tree v2.9.7` · `skate tree windows 11` · `skate tree x64` · `skate tree download` · `skate tree github` · `skate tree 2026` · `skate tree portable` · `skate tree setup` · `skate tree config`
+
+
+---
+### Search Queries & Indexed Tags
+`skate tree script` · `skate tree cheat` · `skate tree cheats` · `skate tree hack` · `skate tree executor` · `skate tree keyless` · `skate tree auto farm` · `skate tree esp` · `skate tree aimbot` · `skate tree mod menu` · `skate tree download` · `skate tree 2026`
